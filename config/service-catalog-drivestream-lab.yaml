@@ -1,0 +1,27 @@
+apiVersion: launchpad/v1
+kind: ServiceCatalog
+
+org: drivestream-lab
+
+services:
+  orange-man-meta:
+    stack: meta-pm
+    description: Orange Man meta
+    status: live
+    teams: [platform-engineer]
+    links:
+      repo: https://github.com/drivestream-lab/orange-man-meta
+  orange-man-api:
+    stack: python-backend
+    description: Orange Man backend
+    status: live
+    teams: [platform-engineer]
+    links:
+      repo: https://github.com/drivestream-lab/orange-man-api
+  orange-man-web:
+    stack: nextjs-frontend
+    description: Orange Man frontend
+    status: live
+    teams: [platform-engineer]
+    links:
+      repo: https://github.com/drivestream-lab/orange-man-web

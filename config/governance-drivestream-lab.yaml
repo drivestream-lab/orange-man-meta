@@ -1,0 +1,50 @@
+apiVersion: launchpad/v1
+kind: GovernanceConfig
+
+org: drivestream-lab
+profile: github
+tracker:
+  kind: github
+  project: Orange Man
+
+stack_profiles:
+  meta-pm: Programme management
+  python-backend: Python service
+  nextjs-frontend: Next.js frontend
+
+teams:
+  - name: platform-engineer
+    description: Platform owners
+    privacy: closed
+
+repos:
+  orange-man-meta:
+    stack: meta-pm
+    role: meta
+    teams: [platform-engineer]
+    visibility: public
+    description: Orange Man meta
+  orange-man-api:
+    stack: python-backend
+    role: service
+    teams: [platform-engineer]
+    visibility: public
+    description: Orange Man backend
+  orange-man-web:
+    stack: nextjs-frontend
+    role: frontend
+    teams: [platform-engineer]
+    visibility: public
+    description: Orange Man frontend
+
+policy:
+  default_branch: main
+  integration_branch: develop
+  require_pr_reviews: 1
+  dismiss_stale_reviews: true
+
+project_board:
+  enabled: true
+  name: Orange Man
+  number: 12
+  url: https://github.com/orgs/drivestream-lab/projects/12

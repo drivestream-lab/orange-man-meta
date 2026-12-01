@@ -1,0 +1,8 @@
+apiVersion: launchpad/v1
+kind: Programme
+programme: Orange Man
+programme_slug: orange-man
+org: drivestream-lab
+meta_repo: orange-man-meta
+forge:
+  provider: github
