@@ -1,0 +1,6 @@
+[submodule "prayog-skills"]
+	path = prayog-skills
+	url = https://github.com/drivestream-lab/prayog-skills
+[submodule ".harness/community/skills"]
+	path = .harness/community/skills
+	url = https://github.com/mattpocock/skills
