@@ -22,7 +22,7 @@ INIT-ORANGE-001 is reversed in part: a season watch is stored, and an email is c
 
 This confirmation shape is the one promoted (D-21). A rival with one season notice and no confirmation was drafted and not chosen (D-20).
 
-Open: Legal has not confirmed consent before an address is collected (A-01). If Legal says no, addresses are not collected and notices are not sent. Demand is assumed (A-02): fewer than 25 new watches in the first 60 days fails the initiative. Visitors opening the notice is assumed (A-03). Which store a watch belongs to, and what marks a variety as entering season, stay open (OQ-01, OQ-02).
+Legal has confirmed consent to collect an email address and send a season notice (A-01). Demand is assumed (A-02): fewer than 25 new watches in the first 60 days fails the initiative. Visitors opening the notice is assumed (A-03). Which store a watch belongs to, and what marks a variety as entering season, stay open (OQ-01, OQ-02).
 
 ## intent
 
@@ -172,7 +172,7 @@ No other live PRD is touched. This PRD does not supersede INIT-ORANGE-001.
 
 | ID | Assumption | Evidence | REQs | If false | Confirm | Status |
 |---|---|---|---|---|---|---|
-| A-01 | Legal will name a consent that allows collecting an email address and sending a season notice through NotifyHub. | none | REQ-01, REQ-04, REQ-11 | Do not collect addresses and do not send notices. The weekly count can still be produced only from watches already allowed; with no consent, no watches are saved. | Legal, prd-gate | open |
+| A-01 | Legal will name a consent that allows collecting an email address and sending a season notice through NotifyHub. | none | REQ-01, REQ-04, REQ-11 | Do not collect addresses and do not send notices. The weekly count can still be produced only from watches already allowed; with no consent, no watches are saved. | Legal, prd-gate | confirmed — Legal has confirmed to collect an email address and send a season notice. |
 | A-02 | Visitors will add watches. The claim is assumed, not observed. The initiative fails if fewer than 25 new watches are added in the first 60 days. | assumed | REQ-01 | Stop the initiative. Do not treat a quiet 60 days as success on the strength of the mailer. | PM, release | open |
 | A-03 | Visitors will open the season notice. The claim is assumed. Evidence is weak. | assumed | REQ-04 | The 70% open count fails and the shape does not meet its success measure. | PM, release | open |
 
@@ -434,7 +434,8 @@ No other live PRD is touched. This PRD does not supersede INIT-ORANGE-001.
       "evidence": "none",
       "kills_shape": true,
       "confirm_by": {"who": "Legal", "stage": "prd-gate"},
-      "status": "open"
+      "status": "confirmed",
+      "status_note": "Legal has confirmed to collect an email address and send a season notice."
     },
     {
       "id": "A-02",
